@@ -53,7 +53,7 @@ REPOSITORY                   TAG              IMAGE ID       CREATED       SIZE
 mikrotik/winbox              4.5              960b298f5041   4 days ago    603MB
 mikrotik/winbox              latest           960b298f5041   4 days ago    603MB
 ```
-## Using docker-winbox with ContainerLab and the official MikroTik CHR Docker image
+## Using docker-winbox with ContainerLab
 
 Using the docker-winbox image is as simple as adding it to your lab's clab.yaml file:
 
